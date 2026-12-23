@@ -4,7 +4,7 @@ Real-time positioning guidance for X-ray radiographers, built for resource-const
 
 ## What it is
 
-PositionAI uses two smartphones and a laptop to give radiographers live visual feedback while positioning patients for X-ray exposure. A "ghost skeleton" overlay shows the target position; the live skeleton turns red → yellow → green as the patient is moved into place. When both camera angles are green, the laptop displays a **READY** signal and the radiographer can expose.
+PositionAI is a prototype designed to give radiographers live visual feedback while positioning patients for X-ray exposure, using two smartphones and a laptop. In the planned system, a "ghost skeleton" overlay shows the target position and the live skeleton turns red → yellow → green as the patient is moved into place. When both camera angles are green, the laptop displays a **READY** signal and the radiographer can expose. So far each part has been tested separately (see Status).
 
 The problem it addresses: incorrect patient positioning is a leading cause of repeat X-ray exposures in rural and lower-resource hospitals where dedicated radiographers may not be available and assistants are trained on the job. Each retake means additional radiation dose to the patient, missed diagnostic detail, and machine wear. Camera-based positioning aids exist, mostly built into new premium X-ray systems or sold as add-ons. PositionAI explores a low-cost, phone-based setup for hospitals that cannot replace their machines.
 
@@ -115,7 +115,7 @@ Stereo calibration files (`stereo_calib_*.npz`) and per-session ghost calibratio
 
 **Mo (Benjamaporn)** — single developer.
 
-Background: BEng Mechanical Engineering (Thammasat); Postgraduate Diploma in Medical Radiation Physics (Swansea University — CT imaging, ICRP 89/93 dose modelling); 4 months as a radiographer assistant during COVID-19, performing bedside chest X-rays in a temporary hospital.
+Background: BEng Mechanical Engineering (Thammasat); Postgraduate Diploma in Medical Radiation Physics (Swansea University — CT imaging, ICRP 89/93 dose modelling); 4 months as a radiologic technician assistant during COVID-19, assisting radiographers with bedside chest X-rays in a temporary field hospital.
 
 Clinical input:
 - A radiographer I worked with during COVID-19, whose answers to my questions shaped this idea.
@@ -132,4 +132,4 @@ Code written with AI coding assistants. I designed the system, ran and measured 
 
 ## License
 
-To be added — the core will be released under Apache 2.0 once the MVP is integrated. The validated clinical database for Thai hospital deployment will remain proprietary.
+To be added — the core will be released under Apache 2.0 once the MVP is integrated. Any validated clinical database developed later for Thai hospital deployment will remain proprietary.
